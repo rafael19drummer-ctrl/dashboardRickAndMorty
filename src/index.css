@@ -1,0 +1,60 @@
+:root {
+  color-scheme: dark;
+
+  --cor-fundo: #0a0f0d;
+  --cor-fundo-alt: #0f1714;
+  --cor-superficie: #131f1a;
+  --cor-superficie-borda: #1f352c;
+  --cor-superficie-hover: #182820;
+
+  --cor-verde: #26d97f;
+  --cor-verde-escuro: #0f8a4f;
+  --cor-ciano: #35e0e0;
+  --cor-ciano-escuro: #0e7a7a;
+  --cor-vermelho: #ff5c5c;
+  --cor-amarelo: #ffcf5c;
+
+  --cor-texto: #e8f5ef;
+  --cor-texto-suave: #9fb8ad;
+  --cor-texto-apagado: #6e8478;
+
+  --raio: 12px;
+  --sombra: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --transicao: 0.2s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(53, 224, 224, 0.08), transparent 60%),
+    radial-gradient(1000px 500px at 10% 0%, rgba(38, 217, 127, 0.08), transparent 60%),
+    var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+select {
+  font-family: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
